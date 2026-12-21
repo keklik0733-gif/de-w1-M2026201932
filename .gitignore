@@ -1,0 +1,9 @@
+# Data faylları yüklənmir
+sales_*.csv
+*.jsonl
+*.parquet
+data/
+.venv/
+__pycache__/
+TASK_NOTES.md
+SAVUNMA_NOTLARI.md
