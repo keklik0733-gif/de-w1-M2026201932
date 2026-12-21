@@ -1,0 +1,50 @@
+{
+  "csv (mənbə)": {
+    "size_mb": 44.88,
+    "read_all_s_avg": 0.148,
+    "read_amount_s_avg": 0.146
+  },
+  "jsonl": {
+    "write_s_avg": 2.395,
+    "write_runs": [
+      2.352,
+      2.54,
+      2.292
+    ],
+    "size_mb": 96.77,
+    "read_all_s_avg": 0.09,
+    "read_amount_s_avg": 0.074
+  },
+  "parquet_snappy": {
+    "write_s_avg": 0.137,
+    "write_runs": [
+      0.16,
+      0.12,
+      0.132
+    ],
+    "size_mb": 8.53,
+    "read_all_s_avg": 0.047,
+    "read_amount_s_avg": 0.004,
+    "row_groups": 2,
+    "amount_rg0_min_max": [
+      0.16,
+      2637.59
+    ]
+  },
+  "parquet_zstd": {
+    "write_s_avg": 0.13,
+    "write_runs": [
+      0.133,
+      0.127,
+      0.129
+    ],
+    "size_mb": 5.28,
+    "read_all_s_avg": 0.025,
+    "read_amount_s_avg": 0.004,
+    "row_groups": 2,
+    "amount_rg0_min_max": [
+      0.16,
+      2637.59
+    ]
+  }
+}
