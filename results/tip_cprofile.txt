@@ -1,0 +1,13 @@
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     18/1    0.000    0.000    2.963    2.963 {built-in method builtins.exec}
+        1    0.000    0.000    2.963    2.963 w1.py:1(<module>)
+        1    0.849    0.849    2.941    2.941 w1.py:36(stream)
+  1099509    1.768    0.000    1.810    0.000 w1.py:16(read_rows)
+  1099508    0.279    0.000    0.280    0.000 w1.py:25(parse_amount)
+     5746    0.004    0.000    0.042    0.000 <frozen codecs>:322(decode)
+     5746    0.038    0.000    0.038    0.000 {built-in method _codecs.utf_8_decode}
+     29/5    0.000    0.000    0.022    0.004 <frozen importlib._bootstrap>:1360(_find_and_load)
+     29/5    0.000    0.000    0.022    0.004 <frozen importlib._bootstrap>:1308(_find_and_load_unlocked)
+     28/5    0.000    0.000    0.016    0.003 <frozen importlib._bootstrap>:914(_load_unlocked)
